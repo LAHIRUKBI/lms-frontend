@@ -66,7 +66,7 @@ export default function AdminStudentView() {
   const [searchTerm, setSearchTerm] = useState("");
 
   const [currentPage, setCurrentPage] = useState(1);
-  const itemsPerPage = 5; 
+  const itemsPerPage = 7; 
 
   const [singleDeleteStudent, setSingleDeleteStudent] = useState<Student | null>(null);
   const [isDeleteAllModalOpen, setIsDeleteAllModalOpen] = useState(false);
